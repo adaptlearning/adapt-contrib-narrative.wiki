@@ -9,7 +9,7 @@
 <img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/narrative02.gif" alt="Narrative operating on a mobile device"> On mobile devices, the narrative text is collapsed above the image.  
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-narrative/wiki/Usage-and-Tips)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-narrative/wiki/Usage-and-Tips)
 
 ##Installation
 
