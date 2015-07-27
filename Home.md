@@ -1,4 +1,4 @@
-#adapt-contrib-narrative
+#Narrative
 
 **Narrative** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
