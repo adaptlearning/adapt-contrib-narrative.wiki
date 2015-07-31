@@ -1,5 +1,12 @@
 ##Usage  
-Bullets describing situations **Narrative** is good at addressing. 
+**Narrative** is ideal for providing information relating to:
+
+* a process, procedure or diagram
+* a range of products
+* the views of a group of individuals
+* a timeline
+
+As the mobile fall-back for **Hot Graphic*, it can be used in the same situations.
 
 ###Layouts
 Spanned (full width).
